@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>БайкалСтрой — Строительство домов под ключ</title>
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main" data-i18n="skip">Перейти к основному содержанию</a>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#home">Байкал<span>Строй</span></a>
+    <nav aria-label="Основная навигация">
+      <ul>
+        <li><a href="#about" data-i18n="nav_about">О компании</a></li>
+        <li><a href="#services" data-i18n="nav_services">Услуги</a></li>
+        <li><a href="#projects" data-i18n="nav_projects">Наши объекты (7)</a></li>
+        <li><a href="#form" data-i18n="nav_form">Расчёт сметы</a></li>
+      </ul>
+    </nav>
+    <div class="tools">
+      <div role="group" aria-label="Выбор языка">
+        <button type="button" class="lang-btn" id="langRu" aria-pressed="true" lang="ru">RU</button>
+        <button type="button" class="lang-btn" id="langEn" aria-pressed="false" lang="en">EN</button>
+      </div>
+      <button type="button" class="a11y-btn" id="a11yToggle" aria-expanded="false" aria-controls="a11yPanel" data-i18n="a11y_btn">Доступность</button>
+    </div>
+  </div>
+</header>
+
+<aside class="a11y-panel" id="a11yPanel" role="dialog" aria-modal="false" aria-labelledby="a11yTitle" hidden>
+  <h2 id="a11yTitle" data-i18n="a11y_title">Настройки доступности</h2>
+  <div class="a11y-row"><span data-i18n="a11y_big">Крупный шрифт</span><button class="switch" id="swBig" role="switch" aria-checked="false" aria-label="Крупный шрифт"></button></div>
+  <div class="a11y-row"><span data-i18n="a11y_spacing">Увеличенный интервал</span><button class="switch" id="swSpacing" role="switch" aria-checked="false" aria-label="Увеличенный интервал"></button></div>
+  <div class="a11y-row"><span data-i18n="a11y_contrast">Повышенный контраст</span><button class="switch" id="swContrast" role="switch" aria-checked="false" aria-label="Повышенный контраст"></button></div>
+  <div class="a11y-row"><span data-i18n="a11y_mono">Монохромный режим</span><button class="switch" id="swMono" role="switch" aria-checked="false" aria-label="Монохромный режим"></button></div>
+  <div class="a11y-row"><span data-i18n="a11y_underline">Подчёркивать ссылки</span><button class="switch" id="swUnder" role="switch" aria-checked="false" aria-label="Подчёркивать ссылки"></button></div>
+  <div class="a11y-row"><span data-i18n="a11y_cursor">Крупный курсор</span><button class="switch" id="swCursor" role="switch" aria-checked="false" aria-label="Крупный курсор"></button></div>
+  <div class="a11y-row"><span data-i18n="a11y_noanim">Отключить анимации</span><button class="switch" id="swNoanim" role="switch" aria-checked="false" aria-label="Отключить анимации"></button></div>
+  <div class="a11y-row"><span data-i18n="a11y_deaf">Режим для слабослышащих</span><button class="switch" id="swDeaf" role="switch" aria-checked="false" aria-label="Режим для слабослышащих"></button></div>
+  <p class="hint" data-i18n="a11y_note">Настройки сохраняются на этом устройстве. Для скринридера сайт озвучивается автоматически: ссылки, кнопки и статусы уже размечены.</p>
+</aside>
+
+<main class="in-page" id="main">
+  <!-- HERO -->
+  <section class="hero" id="home" aria-labelledby="heroTitle">
+    <div class="wrap">
+      <h1 id="heroTitle">БайкалСтрой</h1>
+      <p data-i18n="hero_sub">Строительство надёжных домов из бруса и газобетона под ключ</p>
+      <a class="btn btn-ghost" href="#form" data-i18n="hero_cta">Рассчитать стоимость дома</a>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <h2 id="aboutTitle" data-i18n="about_title">О компании</h2>
+      <p data-i18n="about_text">Мы проектируем и строим загородные дома для круглогодичного проживания с учётом сибирского климата. Работаем с проверенным профилированным и строганым брусом, а также с автоклавным газобетоном.</p>
+      <div class="stats">
+        <div class="stat"><b>7+</b><span data-i18n="stat_1">лет опыта в строительстве</span></div>
+        <div class="stat"><b>65+</b><span data-i18n="stat_2">домов сдано точно в срок</span></div>
+        <div class="stat"><b>5 лет</b><span data-i18n="stat_3">гарантии по договору</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" aria-labelledby="svcTitle">
+    <div class="wrap">
+      <h2 id="svcTitle" data-i18n="svc_title">Наши услуги</h2>
+      <ul class="svc">
+        <li><svg width="30" height="30" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z" stroke="#1d5c4d" stroke-width="2" stroke-linejoin="round"/></svg><span data-i18n="svc_1">Дома из бруса с террасами и мансардой</span></li>
+        <li><svg width="30" height="30" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1" stroke="#1d5c4d" stroke-width="2"/><rect x="13" y="4" width="7" height="7" rx="1" stroke="#1d5c4d" stroke-width="2"/><rect x="4" y="13" width="7" height="7" rx="1" stroke="#1d5c4d" stroke-width="2"/><rect x="13" y="13" width="7" height="7" rx="1" stroke="#1d5c4d" stroke-width="2"/></svg><span data-i18n="svc_2">Коттеджи из газобетона</span></li>
+        <li><svg width="30" height="30" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 16l2-5h14l2 5v3h-2M5 19a2 2 0 1 0 0-.01M17 19a2 2 0 1 0 0-.01" stroke="#1d5c4d" stroke-width="2"/><rect x="5" y="7" width="14" height="4" rx="1" stroke="#1d5c4d" stroke-width="2"/></svg><span data-i18n="svc_3">Пристроенные гаражи и хозблоки</span></li>
+        <li><svg width="30" height="30" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M2 20h20M4 20V9h16v11M4 9V6h16v3" stroke="#1d5c4d" stroke-width="2"/><path d="M7 12h4M7 16h4M14 12h3M14 16h3" stroke="#1d5c4d" stroke-width="2"/></svg><span data-i18n="svc_4">Устройство ленточных и свайных фундаментов</span></li>
+        <li><svg width="30" height="30" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M2 12L12 4l10 8" stroke="#1d5c4d" stroke-width="2" stroke-linejoin="round"/><path d="M5 10v9h14v-9" stroke="#1d5c4d" stroke-width="2"/></svg><span data-i18n="svc_5">Кровельные работы и отделка фасадов</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" aria-labelledby="prjTitle">
+    <div class="wrap">
+      <h2 id="prjTitle" data-i18n="prj_title">Построенные объекты</h2>
+      <div class="filters" role="group" aria-label="Фильтр проектов">
+        <button type="button" class="filter-btn" data-filter="all" aria-pressed="true" data-i18n="f_all">Все проекты (7)</button>
+        <button type="button" class="filter-btn" data-filter="brus" aria-pressed="false" data-i18n="f_brus">Из бруса (6)</button>
+        <button type="button" class="filter-btn" data-filter="gazobeton" aria-pressed="false" data-i18n="f_gaz">Из газобетона (1)</button>
+        <div class="search">
+          <label class="sr-only" for="searchInput" data-i18n="search_label">Поиск по проектам</label>
+          <input id="searchInput" type="search" placeholder="Поиск по проектам" data-i18n-ph="search_ph" aria-describedby="searchResult">
+        </div>
+      </div>
+      <p id="searchResult" role="status" aria-live="polite" class="muted" style="min-height:1.4em;margin:4px 0 0"></p>
+      <div class="cards" id="cards"></div>
+    </div>
+  </section>
+
+  <!-- SLIDER -->
+  <section id="slider" aria-labelledby="sliderTitle">
+    <div class="wrap">
+      <h2 id="sliderTitle" data-i18n="slider_title">Наши проекты в лицах</h2>
+      <div class="slider" id="sliderBox" role="group" aria-roledescription="карусель" aria-label="Слайдер проектов">
+        <button type="button" class="slider-nav prev" id="slidePrev" aria-label="Предыдущий слайд">&#10094;</button>
+        <button type="button" class="slider-nav next" id="slideNext" aria-label="Следующий слайд">&#10095;</button>
+        <div id="slides"></div>
+        <div class="dots" id="dots" role="tablist" aria-label="Выбор слайда"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FORM -->
+  <section id="form" aria-labelledby="formTitle">
+    <div class="wrap">
+      <h2 id="formTitle" data-i18n="form_title">Заказать расчёт сметы</h2>
+      <form class="form-card" id="smetaForm" name="smeta" method="POST" data-netlify="true" netlify-honeypot="bot-field" novalidate>
+        <input type="hidden" name="form-name" value="smeta">
+        <p class="sr-only"><label>Не заполняйте это поле, если вы человек: <input name="bot-field"></label></p>
+        <div class="field">
+          <label for="fName" data-i18n="f_name">Ваше имя</label>
+          <input id="fName" name="name" type="text" autocomplete="name" required>
+        </div>
+        <div class="field">
+          <label for="fPhone" data-i18n="f_phone">Телефон</label>
+          <input id="fPhone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required aria-describedby="phoneHint">
+          <p class="hint" id="phoneHint" data-i18n="f_phone_hint">Например: +7 999 123-45-67</p>
+        </div>
+        <div class="field">
+          <label for="fMaterial" data-i18n="f_material">Интересующий материал</label>
+          <select id="fMaterial" name="material" required>
+            <option value="" data-i18n="m_none">— выберите —</option>
+            <option value="brus" data-i18n="m_brus">Брус</option>
+            <option value="gazobeton" data-i18n="m_gaz">Газобетон</option>
+            <option value="unknown" data-i18n="m_unknown">Ещё не определился</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="fWishes" data-i18n="f_wishes">Пожелания по проекту</label>
+          <textarea id="fWishes" name="wishes"></textarea>
+        </div>
+        <button type="submit" class="btn" data-i18n="f_submit">Получить расчёт</button>
+        <p class="hint" data-i18n="f_draft">Черновик формы сохраняется на вашем устройстве.</p>
+        <p id="formResult" role="status" aria-live="assertive" class="hint" style="font-weight:700;min-height:1.4em"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>© 2026 Строительная компания «БайкалСтрой». Все права защищены.</p>
+  </div>
+</footer>
+
+<!-- 404 -->
+<div id="page404" role="region" aria-labelledby="t404">
+  <div class="wrap">
+    <h1 id="t404">404</h1>
+    <h2 data-i18n="e404_title">Такой страницы нет</h2>
+    <p data-i18n="e404_text">Похоже, вы перешли по адресу, которого на сайте нет. Вернитесь на главную — мы уже строим что-то новое там.</p>
+    <p><a class="btn" href="#home" data-i18n="e404_home">На главную</a></p>
+  </div>
+</div>
+
+<!-- Back to top -->
+<button type="button" class="to-top" id="toTop" aria-label="Наверх">&#8593;</button>
+
+<!-- Modal -->
+<div class="overlay" id="overlay">
+  <div class="modal-card" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button type="button" class="modal-close" id="modalClose" aria-label="Закрыть окно">&#10005;</button>
+    <div class="modal-visual" id="modalVisual"></div>
+    <p class="muted" id="modalTags"></p>
+    <h2 id="modalTitle"></h2>
+    <p id="modalDesc"></p>
+    <dl id="modalFacts"></dl>
+    <h3 data-i18n="modal_features">Особенности проекта</h3>
+    <ul id="modalFeatures"></ul>
+  </div>
+</div>
+
+<div class="toasts" id="toasts" aria-hidden="false"></div>
+<div id="srLive" role="status" aria-live="polite" class="sr-only"></div>
+
+
+  <script src="js/script.js" defer></script>
+</body>
+</html>
